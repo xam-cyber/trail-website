@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="form.css">
+
+</head>
+<center>
+    <body>
+
+        <h2>Registration Form</h2>
+            <div class="form-frame">
+                <form id="registrationForm" action="action_page.php" method="post">
+                        <label for="username">Username:</label>
+                        <input type="text" id="username" name="username" required><br><br>
+
+                        <label for="PW">Password:</label>
+                        <input type="password" id="PW" name="PW" required><br><br>
+
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for "female">Female</label><br><br>
+
+                        <input type="hidden" id="emailMe" name="emailMe" value="YourEmail@chuchu.com">
+
+                        <input type="checkbox" id="acceptTerms" name="acceptTerms" required>
+                        <label for="acceptTerms">I accept the terms and conditions</label><br><br>
+
+                        <input type="submit" value="Register">
+                        <input type="reset" value="Reset">
+                </form>
+            </div>
+    </body>
+</center>
+</html>

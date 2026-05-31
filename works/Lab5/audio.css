@@ -1,0 +1,27 @@
+audiocon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.vidwrap {
+    text-align: center;
+    margin: 10px;
+}
+video, audio {
+    border: 1px solid #333;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+video {
+    width: 480px;
+    height: 360px;
+}
+audio {
+    width: 300px;
+}
+.vidwrap h2 {
+    text-align: center;
+    margin: 10px;
+    color: rgb(0, 0, 0);
+}

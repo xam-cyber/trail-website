@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    color: aliceblue;
+}
+body{
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)), url(csubg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 20px 0;
+}
+  .colleges{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 100px;
+     padding: 20px;
+  }
+  .clipped-border{
+    position: relative;
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 50%;
+  }
+  .clipped-border img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+  }
+  .clipped-border:hover img{
+    transform: scale(1.1);
+  }
+  
+  @media screen and (max-width:500px) {
+    .clipped-border{
+       width: 100%;
+       height: auto;
+    }
+  }
